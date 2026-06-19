@@ -1,0 +1,10 @@
+.venv/
+.idea/
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+coverage.xml
+__pycache__/
+*.pyc
+logs/*.log
+requirements.txt
